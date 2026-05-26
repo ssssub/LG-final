@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+~$*
+
+refrigerator_recommender/.venv/
+refrigerator_recommender/__pycache__/
+refrigerator_recommender/simulation_results.csv
+refrigerator_recommender/simulation_summary.csv
+refrigerator_recommender/top5_score_distribution.png

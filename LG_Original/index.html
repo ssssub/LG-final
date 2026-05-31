@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LG 냉장고 탐색 A/B 테스트</title>
+    <link rel="stylesheet" href="styles.css?v=20260530-live-fridge-color" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-mark" aria-label="LG전자">LG</div>
+        <nav class="global-nav" aria-label="주요 카테고리">
+          <a href="#">제품/소모품</a>
+          <a href="#">기획전</a>
+          <a href="#">스토리</a>
+          <a href="#">고객지원</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button">검색</button>
+          <button type="button">마이페이지</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="ranking-section" aria-labelledby="ranking-title">
+        <div class="ranking-head">
+          <h1 id="ranking-title">베스트랭킹</h1>
+          <a href="#">더보기 <span aria-hidden="true">›</span></a>
+        </div>
+        <div class="ranking-grid" id="rankingGrid"></div>
+      </section>
+
+      <section class="category-tabs" aria-label="냉장고 카테고리">
+        <button class="active" type="button" data-category="전체">전체</button>
+        <button type="button" data-category="STEM">STEM</button>
+        <button type="button" data-category="상냉장/하냉동">상냉장/하냉동</button>
+        <button type="button" data-category="양문형">양문형</button>
+        <button type="button" data-category="일반형">일반형</button>
+        <button type="button" data-category="페어설치키트">페어설치키트</button>
+        <button type="button" data-category="냉장고 세트">냉장고 세트</button>
+      </section>
+
+      <section class="catalog-shell">
+        <aside class="filters" aria-label="필터">
+          <div class="quick-filter">
+            <label class="checkbox-row">
+              <input type="checkbox" data-filter="deal" value="다품목할인" />
+              <span></span>
+              다품목할인
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" data-filter="delivery" value="내일배송" />
+              <span></span>
+              내일배송
+            </label>
+          </div>
+
+          <div id="filterGroups"></div>
+
+          <div class="filter-group price-group expanded">
+            <button class="filter-title" type="button" aria-expanded="true">
+              가격
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="filter-body">
+              <div class="range-track">
+                <span></span>
+              </div>
+              <div class="price-inputs">
+                <input id="minPrice" type="text" value="100,000원" aria-label="최소 가격" />
+                <span>~</span>
+                <input id="maxPrice" type="text" value="14,500,000원" aria-label="최대 가격" />
+              </div>
+              <button class="apply-price" type="button">적용</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="product-area" aria-labelledby="catalog-title">
+          <div class="catalog-toolbar">
+            <h2 id="catalog-title">총 <span id="productCount">0</span>개</h2>
+            <label class="sort-select">
+              <span class="sr-only">정렬 기준</span>
+              <select id="sortSelect">
+                <option value="recommended">추천순</option>
+                <option value="popular">인기순</option>
+                <option value="price-low">낮은 가격순</option>
+                <option value="price-high">높은 가격순</option>
+                <option value="newest">최신순</option>
+              </select>
+            </label>
+          </div>
+          <div class="selected-filters" id="selectedFilters" aria-live="polite"></div>
+          <div class="product-grid" id="productGrid"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="products-db.js?v=20260530-live-fridge-color"></script>
+    <script src="app.js?v=20260530-live-fridge-color"></script>
+  </body>
+</html>
